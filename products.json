@@ -1,0 +1,21 @@
+[
+  {"name":"LED Strip Lights","price":3000,"image":"images/led-lights.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Bluetooth Speaker","price":4500,"image":"images/bluetooth-speaker.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Wireless Earbuds","price":3500,"image":"images/wireless-earbuds.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Smartwatch","price":6500,"image":"images/smartwatch.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Mini Projector","price":9000,"image":"images/mini-projector.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Men's Casual Shirt","price":2500,"image":"images/mens-shirt.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Women's Summer Dress","price":2800,"image":"images/womens-dress.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Laptop Stand","price":1800,"image":"images/laptop-stand.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Phone Ring Holder","price":800,"image":"images/phone-ring.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Wireless Charger","price":2200,"image":"images/wireless-charger.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Men's Sneakers","price":4500,"image":"images/mens-sneakers.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Women's Handbag","price":5000,"image":"images/womens-handbag.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Air Fryer","price":12000,"image":"images/air-fryer.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Coffee Maker","price":7000,"image":"images/coffee-maker.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Gaming Mouse","price":2500,"image":"images/gaming-mouse.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Mechanical Keyboard","price":3500,"image":"images/mechanical-keyboard.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Men's Watch","price":4000,"image":"images/mens-watch.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Women's Sunglasses","price":1500,"image":"images/womens-sunglasses.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"},
+  {"name":"Desk Lamp LED","price":2000,"image":"images/desk-lamp.jpg","paypal":"https://www.paypal.com/paypalme/YOURPAYPALLINK","whatsapp":"https://wa.me/2547XXXXXXXX"}
+]
